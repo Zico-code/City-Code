@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">City Code</string>
+    <string name="codelabel">Zip Code</string>
+    <string name="citylabel">City Name</string>
+    <string name="hint_zipcode">Enter zipcode</string>
+    <string name="hint_city">Enter city</string>
+    <string name="btn_add">Add to list</string>
+</resources>
