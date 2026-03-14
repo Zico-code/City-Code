@@ -1,22 +1,27 @@
 package com.example.myapplication;
 
+import androidx.annotation.NonNull;
+
 public class Zipcode {
-    private String code;
-    private String city;
-    public Zipcode(String code, String city){
+    private final String code;
+    private final String city;
+
+    public Zipcode(String code, String city) {
         this.code = code;
         this.city = city;
     }
 
-    public String getCode(){
+    public String getCode() {
         return code;
     }
 
-    public String getCity(){
+    public String getCity() {
         return city;
     }
 
-    public String toString(){
+    @NonNull
+    @Override
+    public String toString() {
         return getCode() + " " + getCity();
     }
 }
